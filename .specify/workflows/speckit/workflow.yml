@@ -7,7 +7,9 @@ workflow:
   description: "Runs specify → plan → tasks → implement with review gates"
 
 requires:
-  # Gate verdict inputs require CLI 0.15.1 or later.
+  # Gate verdict inputs require CLI 0.15.1 or later. CLI versioning is
+  # separate from the Spec Kit template/skill version (1.5.1, see
+  # .specify/init-options.json); the two numbers are not expected to match.
   speckit_version: ">=0.15.1"
   integrations:
     # The four commands below (specify, plan, tasks, implement) are core
@@ -23,6 +25,7 @@ requires:
       - "copilot"
       - "gemini"
       - "opencode"
+      - "vibe"
 
 inputs:
   spec:
